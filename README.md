@@ -14,6 +14,7 @@ Available in English and Português (switch in Settings).
 - **Schedule:** run a mode or the blue light filter at a set time, on chosen days.
 - **Advanced:** power, factory resets, and read-only monitor information.
 - **Tray icon:** closing the window keeps the app running in the system tray.
+- **THE APP OPENS ON TRAY** The first time opening may be slow.
 
 ## Requirements
 
